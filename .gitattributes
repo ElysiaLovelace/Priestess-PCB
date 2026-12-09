@@ -1,0 +1,12 @@
+# 二进制文件：禁止行尾转换、禁止文本 diff
+*.epro2  binary
+*.epru   binary
+*.png    binary
+*.jpg    binary
+*.jpeg   binary
+*.webp   binary
+*.zip    binary
+*.pdf    binary
+*.stl    binary
+*.step   binary
+*.stp    binary

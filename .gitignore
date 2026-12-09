@@ -1,0 +1,15 @@
+# 系统文件
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# 编辑器临时/自动保存
+~$*
+*.tmp
+*.bak
+*.autosave
+*~
+
+# 本地备份目录
+备份/
+backup/
